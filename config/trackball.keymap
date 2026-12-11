@@ -1,7 +1,7 @@
 #include <dt-bindings/zmk/input_transform.h>
 #include <input/processors.dtsi>
 #include <zephyr/dt-bindings/input/input-event-codes.h>
-#include <dt-bindings/zmk/matrix_transform.h>
+/* #include <dt-bindings/zmk/matrix_transform.h> */
 #include <scroll-snap.dtsi>
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/bt.h>
@@ -14,15 +14,15 @@
         zmk,physical-layout = &physical_layout_0;
     };
 
-    default_transform: keymap_transform_0 {
-        compatible = "zmk,matrix-transform";
-        columns = <2>;
-        rows = <2>;
-        map = <
-        RC(0,3) RC(0,2)
-        RC(0,5) RC(0,4)
-        >;
-    };
+    /* default_transform: keymap_transform_0 { */
+    /*     compatible = "zmk,matrix-transform"; */
+    /*     columns = <2>; */
+    /*     rows = <2>; */
+    /*     map = < */
+    /*     RC(0,3) RC(0,2) */
+    /*     RC(0,5) RC(0,4) */
+    /*     >; */
+    /* }; */
 
     combos {
         compatible = "zmk,combos";
