@@ -10,9 +10,9 @@
 
 / {
     // 1. Add this chosen block to tell ZMK Studio where the layout is
-    chosen {
-        zmk,physical-layout = &physical_layout_0;
-    };
+    /* chosen { */
+    /*     zmk,physical-layout = &physical_layout_0; */
+    /* }; */
 
     /* default_transform: keymap_transform_0 { */
     /*     compatible = "zmk,matrix-transform"; */
